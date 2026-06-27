@@ -34,7 +34,7 @@ job. Pin a specific filename so you control upgrade timing.
 ### B. Direct from GitHub (quick try / dev only)
 
 ```python
-%pip install "any2md[agent,databricks] @ https://github.com/t0lab/any2md/raw/main/dist/any2md-0.0.1-py3-none-any.whl"
+%pip install "any2md[agent,databricks] @ https://github.com/timezlab/any2md/raw/main/dist/any2md-0.0.1-py3-none-any.whl"
 dbutils.library.restartPython()
 ```
 
